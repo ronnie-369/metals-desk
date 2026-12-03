@@ -13,7 +13,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,
 .wrap{max-width:1100px;margin:0 auto;padding:0 18px 70px}
 .mast{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
 .mast .brand{font-family:'Playfair Display',serif;font-size:18px;text-decoration:none;color:var(--ink)}
-.mast .brand small{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--gray);margin-left:10px}
+.mast .by{font-size:13px;color:var(--gray);margin-left:10px}
+.mast .by a{color:var(--copper);text-underline-offset:3px}
 .mast nav a{font-size:14px;color:var(--gray);text-decoration:none;margin-left:18px}.mast nav a.on{color:var(--ink);border-bottom:2px solid var(--copper)}
 .teaser{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);padding:18px 22px;margin-top:16px}
 .teaser b{font-family:'Playfair Display',serif;font-size:20px;font-weight:500}
@@ -90,7 +91,7 @@ h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(24px,2.6
 </head>
 <body>
 <div class="wrap">
-<header class="mast"><a class="brand" href="/">Metals Desk<small>by Bombay Breed</small></a><nav><a class="on" href="/">Desk</a><a href="/coins">Coins</a></nav></header>
+<header class="mast"><div><a class="brand" href="/">Metals Desk</a><small class="by">by <a href="https://bombaybreed.com">Bombay Breed</a></small></div><nav><a class="on" href="/">Desk</a><a href="/coins">Coins</a></nav></header>
 <p class="kicker">The decision page</p>
 <h1>Is Today a Day to Buy Gold or Silver in India?</h1>
 <p class="stand">Open it once a day. The brief says what moved since yesterday and what to watch; the dial says whether conditions favour a buyer or a seller; the Coins page says where the same 10 grams is cheapest today.</p>
