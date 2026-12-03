@@ -5,22 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Metals Desk | Gold and Silver ETFs in Plain English</title>
 <meta name="description" content="GOLDBEES and SILVERBEES prices, what is moving them, and whether today's conditions favour buying or selling. Updated through the trading day.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FBFBF9;--ink:#0A0A0A;--copper:#C0946D;--slate:#1A3C5B;--gray:#6B7280;--line:#E5E3DD;--white:#fff;--up:#2F6B4F;--down:#A33A2F;--amber:#B7791F}
+:root{--bg:#FBFBF9;--ink:#0A0A0A;--copper:#8F5A39;--chart-copper:#C0946D;--slate:#1A3C5B;--gray:#6B7280;--line:#E5E3DD;--white:#fff;--up:#2F6B4F;--down:#A33A2F;--amber:#B7791F}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.5}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55}
 .wrap{max-width:1100px;margin:0 auto;padding:0 18px 70px}
 .mast{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
 .mast .brand{font-family:'Playfair Display',serif;font-size:18px;text-decoration:none;color:var(--ink)}
-.mast .brand small{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);margin-left:10px}
+.mast .brand small{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--gray);margin-left:10px}
 .mast nav a{font-size:14px;color:var(--gray);text-decoration:none;margin-left:18px}.mast nav a.on{color:var(--ink);border-bottom:2px solid var(--copper)}
-.teaser{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--copper);padding:18px 22px;margin-top:16px}
+.teaser{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);padding:18px 22px;margin-top:16px}
 .teaser b{font-family:'Playfair Display',serif;font-size:20px;font-weight:500}
 .teaser a{color:var(--ink);font-weight:600;font-size:14px}
-.kicker{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);margin:0 0 8px}
-h1{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(26px,4vw,40px);line-height:1.1;margin:0 0 8px}
-.stand{color:var(--slate);font-size:17px;max-width:720px;margin:0 0 6px}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--copper);margin:0 0 14px}
+.sl{font-size:14px;font-weight:500;color:var(--gray);margin:0 0 6px}
+h1{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(32px,4.6vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;max-width:900px}
+.stand{color:var(--ink);font-size:19px;line-height:1.5;max-width:720px;margin:0 0 10px}
 .stamp{color:var(--gray);font-size:13px;margin:0 0 26px}
 .grid{display:grid;grid-template-columns:1fr;gap:16px}
 @media(min-width:860px){.grid{grid-template-columns:1fr 1fr}}
@@ -40,9 +41,9 @@ h1{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(26px,4vw
 .say{margin:16px 0 0;font-size:16px}
 .rets{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
 .rets div{text-align:center}.rets b{display:block;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gray);letter-spacing:.08em;font-weight:500}.rets span{font-size:14px;font-weight:600}
-.sec{margin-top:44px}
-h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 0 6px}
-.sub{color:var(--gray);margin:0 0 16px;max-width:720px}
+.sec{margin-top:72px}
+h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.01em;margin:0 0 10px}
+.sub{color:var(--ink);margin:0 0 18px;max-width:720px}
 .dialwrap{display:grid;grid-template-columns:1fr;gap:16px}
 @media(min-width:860px){.dialwrap{grid-template-columns:1fr 1fr}}
 .dial svg{width:100%;max-width:340px;display:block;margin:0 auto}
@@ -72,7 +73,7 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 .b .v{font-family:'Playfair Display',serif;font-size:28px;margin:6px 0 2px;line-height:1.1}
 .b .d{font-size:14px;font-weight:600}
 .b p{margin:8px 0 0;font-size:13px;color:var(--gray);line-height:1.45}
-.watch{list-style:none;padding:0;margin:14px 0 0;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--copper)}
+.watch{list-style:none;padding:0;margin:14px 0 0;background:var(--white);border:1px solid var(--line)}
 .watch li{padding:10px 18px;border-bottom:1px solid var(--line);font-size:15px}.watch li:last-child{border-bottom:0}
 .log{overflow-x:auto}
 .log table{min-width:760px}
@@ -82,6 +83,7 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 .note{color:var(--gray);font-size:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:14px;max-width:860px}
 .err{background:#FBF4EC;border:1px solid var(--copper);padding:14px 16px;font-size:14px;margin:0 0 20px}
 .hide{display:none}
+.sub a,.stand a,.note a{color:var(--copper);text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -94,7 +96,7 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 <div class="err hide" id="err"></div>
 
 <section>
-<p class="kicker">Today's brief</p>
+<p class="sl">Today's brief</p>
 <h2 id="brief-h">What moved since yesterday</h2>
 <p class="sub" id="brief-sub">Loading the day's changes...</p>
 <div class="brief" id="brief"></div>
@@ -102,7 +104,7 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 </section>
 
 <section class="sec">
-<p class="kicker">Conditions check</p>
+<p class="sl">Conditions check</p>
 <h2>Does today favour a buyer or a seller?</h2>
 <p class="sub">Three things decide what you pay for a gold or silver ETF in India: the metal's price, the rupee, and whether the fund trades above or below the metal it holds. The dial moves only when they line up. It is a conditions check, not a forecast.</p>
 <div class="dialwrap" id="dials"></div>
@@ -110,21 +112,21 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 </section>
 
 <section class="sec">
-<p class="kicker">The log</p>
+<p class="sl">The log</p>
 <h2>The last twenty trading days, one line each</h2>
 <p class="sub">The desk writes one row every trading day after the close. Today's row is highlighted. Coin prices begin from the day the log started; the rest is backfilled from the price series.</p>
 <div class="log"><table id="log"><thead><tr><th>Date</th><th class="n">GOLDBEES</th><th class="n">SILVERBEES</th><th class="n">Gold $</th><th class="n">Silver $</th><th class="n">USDINR</th><th class="n">Real yield</th><th class="n">Shanghai</th><th>Cheapest coin</th><th class="n">Coin premium</th></tr></thead><tbody></tbody></table></div>
 </section>
 
 <section class="sec">
-<p class="kicker">The two ETFs</p>
+<p class="sl">The two ETFs</p>
 <h2>Where GOLDBEES and SILVERBEES stand today</h2>
 <p class="sub">Price, today's move, position in the one-year range, and returns. The badge reads price against the desk's watch levels.</p>
 <div class="grid" id="cards"></div>
 </section>
 
 <section class="sec">
-<p class="kicker">Gold and US interest rates</p>
+<p class="sl">Gold and US interest rates</p>
 <h2>Why gold falls when America pays more to borrow</h2>
 <p class="sub">Gold earns nothing. When the real return on a US Treasury bond rises, holding gold costs you that return, so money leaves gold. The copper line is the 10-year real yield; when it climbs, the black line tends to fall. The grey dashed line is the ordinary 10-year yield before inflation.</p>
 <div class="tiles" id="ratetiles"></div>
@@ -133,7 +135,7 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 </section>
 
 <section class="sec">
-<p class="kicker">What China pays</p>
+<p class="sl">What China pays</p>
 <h2>Is Shanghai paying more for gold than London?</h2>
 <p class="sub">China is the largest physical buyer. The Shanghai Gold Exchange sets a benchmark twice a day in yuan per gram. When Shanghai pays more than the London price converted to yuan, Chinese demand is pulling metal east and supports the world price. A discount means Chinese buyers have stepped back.</p>
 <div class="tiles" id="cntiles"></div>
@@ -141,14 +143,14 @@ h2{font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 
 </section>
 
 <section class="sec">
-<p class="kicker">Two years of price</p>
+<p class="sl">Two years of price</p>
 <h2>Where price sits against its own history</h2>
 <p class="sub">The grey line is the 200-day average, the simplest test of whether a market is in an uptrend or a downtrend. Dashed lines are the watch levels. A level matters most when a month closes on the other side of it.</p>
 <div class="grid" id="charts"></div>
 </section>
 
 <section class="sec">
-<p class="kicker">What is moving them</p>
+<p class="sl">What is moving them</p>
 <h2>The forces behind the price</h2>
 <div class="drivers" id="drivers"></div>
 </section>
